@@ -337,9 +337,10 @@ All JSON responses include `handover_ref` at the top level.
 | `GET /api/health` | Liveness + finalisation timestamp. |
 
 The handover field is added by HTTP middleware, not per handler, so new
-endpoints and error documents get it automatically. Every response, including
-validation errors and configuration history, must contain the top-level
-`handover_ref: "NOC-5998"` field.
+JSON endpoints and error documents get it automatically. Every JSON response,
+including validation errors and configuration history, contains the top-level
+`handover_ref: "NOC-5998"` field. The CSV download route returns the feed file
+directly.
 
 ---
 

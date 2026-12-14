@@ -159,7 +159,7 @@ function AnswersPanel({ report }: Props) {
     {
       id: "A1",
       label: "Clean readings",
-      description: "Number of readings left after R1.",
+      description: "Number of readings left after R1. Aim to have this by 0:45.",
       value: baseline?.answers.A1?.toLocaleString("en-IN") ?? "",
       capturedAt: baseline?.captured_at,
     },
@@ -187,7 +187,7 @@ function AnswersPanel({ report }: Props) {
     {
       id: "A5",
       label: "Sleeping cells",
-      description: "Cell IDs, separated by commas.",
+      description: "Cell IDs, separated by commas. Wrong guesses cost marks.",
       value: baseline?.answers.A5?.join(", ") ?? "",
       capturedAt: baseline?.captured_at,
       multiline: true,
