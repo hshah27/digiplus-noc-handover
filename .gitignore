@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node.js / frontend build
+node_modules/
+frontend/dist/
+frontend/vite.config.js
+frontend/vite.config.d.ts
+*.tsbuildinfo
+
+# Local environment and editor files
+.env
+.env.*
+.DS_Store
+.vscode/
+
+# Runtime data
+/storage/*.sqlite3
+/storage/*.sqlite3-*
+/storage/detection_config.json
+/storage/*.log
+
+# Local Copilot runtime hooks
+/.github/modernize/.runtime/

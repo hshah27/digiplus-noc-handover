@@ -1,0 +1,64 @@
+{
+  "handover_ref": "NOC-5998",
+  "baseline": {
+    "source": "data/kpi_5min.csv",
+    "captured_at": "2026-12-14T08:01:47Z",
+    "answers": {
+      "A1": 273511,
+      "A2": 74830.68,
+      "A3": 13,
+      "A4": 42.12,
+      "A5": [
+        "MH1636-2",
+        "MH2285-1",
+        "MH7916-1",
+        "MH9404-2",
+        "MH9404-3",
+        "MH9956-1"
+      ]
+    },
+    "feed_metrics": {
+      "raw_rows": 278956,
+      "duplicate_rows_collapsed": 5445,
+      "invalid_rows": 0
+    }
+  },
+  "change_request": {
+    "source": "data/kpi_late.csv",
+    "finalized_at": "2026-12-14T08:02:14Z",
+    "changes": {
+      "maximum_late_age_minutes": null,
+      "minimum_consecutive_down_intervals": 3
+    },
+    "ingestion": {
+      "rows_read": 100,
+      "rows_applied": 100,
+      "new_intervals": 72,
+      "existing_intervals_replaced": 28,
+      "invalid_rows": 0
+    },
+    "answers": {
+      "A6": {
+        "value": 74834.18,
+        "unit": "GB",
+        "meaning": "total traffic after applying the late-reading supplement"
+      },
+      "A7": {
+        "value": 14,
+        "unit": "unplanned incidents",
+        "total_incidents": 20,
+        "planned_incidents": 6,
+        "meaning": "unplanned incidents after R4-R6"
+      }
+    },
+    "final_data": {
+      "raw_rows": 279056,
+      "canonical_readings": 273583,
+      "duplicate_rows_collapsed": 5473,
+      "canonical_rows_flagged_late": 32017,
+      "traffic_bytes": 74834176086527,
+      "sleeping_suspects": 6,
+      "checkpoint_seq": 1066779
+    }
+  }
+}
